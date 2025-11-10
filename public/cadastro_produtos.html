@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maximus Vestis</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <!--<script src="assets/js/app.js"></script>-->
+    <link rel="icon" type="imagex/png"
+        href="https://sdmntprwestus.oaiusercontent.com/files/00000000-f924-6230-a4a1-8407e376ab3c/raw?se=2025-08-29T16%3A20%3A30Z&sp=r&sv=2024-08-04&sr=b&scid=2b0de041-b98e-5a26-a751-3828122b393f&skoid=7399a3a4-0259-4d43-bcd6-a56ceeb4c28b&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-28T21%3A16%3A05Z&ske=2025-08-29T21%3A16%3A05Z&sks=b&skv=2024-08-04&sig=yrafMwq1Cc1bDBxez0gP65nSCegDlpu5qOnVAUbpEDY%3D">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <!--Nav Bar-->
+    <header class="cabecalho">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary" style="background-color: #ff3399 !important;">
+            <div class="container-fluid">
+                <a class="navbar-brand" style="color: white !important; font-size: 40px !important;"
+                    href="index.html">MV</a>
+                <a class="navbar-brand" style="color: white !important; font-size: 40px !important;"
+                    href="index.html">Maximus
+                    Vestis</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation" style="background-color: #ff68b4 !important;">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav">
+
+                        <li class="nav-item">
+                            <a class="nav-link" style="color: white !important; font-size: 18px !important;"
+                                href="index.html">Inicio</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+</header>
+
+<main class="container my-5">
+  <h2 id="subtitulo">Cadastro/Atualização de Produto</h2>
+  
+  <form id="formProduto" class="p-4 bg-light rounded shadow-sm">
+    <div class="mb-3">
+      <label class="form-label">Produto</label>
+      <input type="text" class="form-control" id="produto" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Especificação</label>
+      <input type="text" class="form-control" id="especificacao" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Descrição</label>
+      <textarea class="form-control" id="descricao" rows="3" required></textarea>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Categoria</label>
+      <input type="text" class="form-control" id="categoria" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Preço</label>
+      <input type="number" class="form-control" id="preco" step="0.01" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">URL da Imagem</label>
+      <input type="text" class="form-control" id="imagem" required>
+    </div>
+
+    <button type="submit" class="btn btn-pink">Salvar</button>
+  </form>
+</main>
+
+
+
+<script>
+const apiURL = "http://localhost:3000/produtos";
+const form = document.getElementById("formProduto");
+const params = new URLSearchParams(window.location.search);
+const produtoId = params.get("id");
+
+// Se estiver editando, carrega os dados no formulário
+if (produtoId) {
+  fetch(`${apiURL}/${produtoId}`)
+    .then(res => res.json())
+    .then(produto => {
+      form.produto.value = produto.produto;
+      form.especificacao.value = produto.especificacao;
+      form.descricao.value = produto.descricao;
+      form.categoria.value = produto.categoria;
+      form.preco.value = produto.preco;
+      form.imagem.value = produto.imagem;
+    })
+    .catch(err => console.error("Erro ao carregar produto:", err));
+}
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const produto = {
+    produto: form.produto.value,
+    especificacao: form.especificacao.value,
+    descricao: form.descricao.value,
+    categoria: form.categoria.value,
+    preco: parseFloat(form.preco.value),
+    imagem: form.imagem.value,
+    itens: []
+  };
+
+  try {
+    if (produtoId) {
+      await fetch(`${apiURL}/${produtoId}`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(produto)
+      });
+      alert("Produto atualizado com sucesso!");
+    } else {
+      const response = await fetch(apiURL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(produto)
+      });
+
+      if (!response.ok) throw new Error("Erro ao cadastrar o produto");
+      alert("Produto cadastrado com sucesso!");
+    }
+
+    setTimeout(() => window.location.href = "index.html", 500);
+  } catch (err) {
+    console.error(err);
+    alert("Erro ao salvar o produto. Verifique o console.");
+  }
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,224 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "produto": "Conjunto",
+      "especificacao": "Conjunto de Top Rosa, Short Jeans Preto e Cinto Preto",
+      "descricao": "Confortável e elegante, ideal para o dia a dia ou eventos casuais.",
+      "categoria": "Feminino",
+      "preco": 146.64,
+      "imagem": "assets/img/roupa1.jpg",
+      "itens": [
+        {
+          "id": 1,
+          "produto": "Conjunto",
+          "especificacao": "Top Preto e Bermuda Beje",
+          "imagem": "assets/img/varoupa1-1.jpg"
+        },
+        {
+          "id": 2,
+          "produto": "Conjunto",
+          "especificacao": "Top Beje e Bermuda Jeans Beje",
+          "imagem": "assets/img/varoupa1-2.jpg"
+        },
+        {
+          "id": 3,
+          "produto": "Conjunto",
+          "especificacao": "Top Preto e Bermuda Jeans Branco",
+          "imagem": "assets/img/varoupa1-3.jpg"
+        },
+        {
+          "id": 4,
+          "produto": "Conjunto",
+          "especificacao": "Top Rosa Claro e Bermuda Jeans Preta",
+          "imagem": "assets/img/varoupa1-4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "produto": "Conjunto",
+      "especificacao": "Conjunto de Regata Branca e Short Jeans Preto",
+      "descricao": "Feita em tecido macio, combina com qualquer look casual.",
+      "categoria": "Feminino",
+      "preco": 132.99,
+      "imagem": "assets/img/roupa2.jpg",
+      "itens": [
+        {
+          "id": 1,
+          "produto": "Conjunto",
+          "especificacao": "Top Rosa e Bermuda Jeans Clara",
+          "imagem": "assets/img/varoupa2-1.jpg"
+        },
+        {
+          "id": 2,
+          "produto": "Conjunto",
+          "especificacao": "Top Marrom e Bermuda Jeans Branca",
+          "imagem": "assets/img/varoupa2-2.jpg"
+        },
+        {
+          "id": 3,
+          "produto": "Conjunto",
+          "especificacao": "Top Rosa, Bermuda Jeans Preta e Suspensório",
+          "imagem": "assets/img/varoupa2-3.jpg"
+        },
+        {
+          "id": 4,
+          "produto": "Conjunto",
+          "especificacao": "Top Preta e Bermuda Jeans",
+          "imagem": "assets/img/varoupa2-4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "produto": "Conjunto",
+      "especificacao": "Conjunto de Top Branco e Short Jeans",
+      "descricao": "Ideal para momentos de lazer.",
+      "categoria": "Feminino",
+      "preco": 176.75,
+      "imagem": "assets/img/roupa3.jpg",
+      "itens": [
+        {
+          "id": 1,
+          "produto": "Conjunto",
+          "especificacao": "Top Rosa Claro e Bermuda Jeans Preta",
+          "imagem": "assets/img/varoupa1-4.jpg"
+        },
+        {
+          "id": 2,
+          "produto": "Conjunto",
+          "especificacao": "Top Preto e Bermuda Beje",
+          "imagem": "assets/img/varoupa1-1.jpg"
+        },
+        {
+          "id": 3,
+          "produto": "Conjunto",
+          "especificacao": "Top Rosa, Bermuda Jeans Preta e Suspensório",
+          "imagem": "assets/img/varoupa2-3.jpg"
+        },
+        {
+          "id": 4,
+          "produto": "Conjunto",
+          "especificacao": "Top Marrom e Bermuda Jeans Branca",
+          "imagem": "assets/img/varoupa2-2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "produto": "Vestido",
+      "especificacao": "Vestido florido na cor Rosa",
+      "descricao": "Perfeita para o verão, combina conforto e estilo.",
+      "categoria": "Feminino",
+      "preco": 153.23,
+      "imagem": "assets/img/roupa4.jpg",
+      "itens": [
+        {
+          "id": 1,
+          "produto": "Vestido",
+          "especificacao": "Vestido florido na cor Branco",
+          "imagem": "assets/img/varoupa4-1.jpg"
+        },
+        {
+          "id": 2,
+          "produto": "Vestido",
+          "especificacao": "Vestido florido na cor Rosa",
+          "imagem": "assets/img/varoupa4-2.jpg"
+        },
+        {
+          "id": 3,
+          "produto": "Vestido",
+          "especificacao": "Vestido florido na cor Rosa",
+          "imagem": "assets/img/varoupa4-3.jpg"
+        },
+        {
+          "id": 4,
+          "produto": "Vestido",
+          "especificacao": "Vestido florido na cor Rosa",
+          "imagem": "assets/img/varoupa4-4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "produto": "Vestido",
+      "especificacao": "Vestido florido na cor Azul",
+      "descricao": "Tendência do momento, ideal para dias quentes e frios.",
+      "categoria": "Feminino",
+      "preco": 182.39,
+      "imagem": "assets/img/roupa5.jpg",
+      "itens": [
+        {
+          "id": 1,
+          "produto": "Vestido",
+          "especificacao": "Vestido florido na cor Rosa",
+          "imagem": "assets/img/varoupa5-1.jpg"
+        },
+        {
+          "id": 2,
+          "produto": "Vestido",
+          "especificacao": "Vestido florido na cor Branco",
+          "imagem": "assets/img/varoupa5-2.jpg"
+        },
+        {
+          "id": 3,
+          "produto": "Vestido",
+          "especificacao": "Vestido florido na cor Rosa",
+          "imagem": "assets/img/varoupa5-3.jpg"
+        },
+        {
+          "id": 4,
+          "produto": "Vestido",
+          "especificacao": "Vestido florido na cor Marrom",
+          "imagem": "assets/img/varoupa5-4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "produto": "Vestido",
+      "especificacao": "Vestido florido na cor Branco",
+      "descricao": "Peça coringa que combina com qualquer estilo.",
+      "categoria": "Feminino",
+      "preco": 167.49,
+      "imagem": "assets/img/roupa6.jpeg",
+      "itens": [
+        {
+          "id": 1,
+          "produto": "Vestido",
+          "especificacao": "Vestido florido na cor Rosa",
+          "imagem": "assets/img/varoupa4-4.jpg"
+        },
+        {
+          "id": 2,
+          "produto": "Vestido",
+          "especificacao": "Vestido florido na cor Branco",
+          "imagem": "assets/img/varoupa4-1.jpg"
+        },
+        {
+          "id": 3,
+          "produto": "Vestido",
+          "especificacao": "Vestido florido na cor Rosa",
+          "imagem": "assets/img/varoupa5-3.jpg"
+        },
+        {
+          "id": 4,
+          "produto": "Vestido",
+          "especificacao": "Vestido florido na cor Branco",
+          "imagem": "assets/img/varoupa5-2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "c176",
+      "produto": "Vestido",
+      "especificacao": "Vestido Vermelho",
+      "descricao": "Tendência de verão ",
+      "categoria": "Feminino",
+      "preco": 143.23,
+      "imagem": "https://dondoca.com.br/wp-content/uploads/2022/10/dondoca_com_br-img-4822.jpg",
+      "itens": []
+    }
+  ]
+}
